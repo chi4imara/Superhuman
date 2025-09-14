@@ -1,0 +1,128 @@
+[
+    {
+        "name": "Spider Man",
+        "category": "Superheroes",
+        "state":
+        {
+            "INTELLIGENCE": 30,
+            "POWER": 40,
+            "SPEED": 50,
+            "ENDURANCE": 60,
+            "REACTION": 70,
+            "PROTECTION": 80
+        },
+        "colors": "#58050E",
+        "id": 1001,
+        "imageURL": "https://s3.iimg.su/s/20/gmTewVYxfaZO0Fn59CvcfHzvX4TwRmTrwzj8HpJ0.png",
+        "isFavorite": true,
+        "buttonColor": "#FF9F0A"
+    },
+    {
+        "name": "Yoda",
+        "category": "Superheroes",
+        "state":
+        {
+            "INTELLIGENCE": 30,
+            "POWER": 40,
+            "SPEED": 50,
+            "ENDURANCE": 60,
+            "REACTION": 70,
+            "PROTECTION": 80
+        },
+        "colors": "#425D17",
+        "id": 1002,
+        "imageURL": "https://s3.iimg.su/s/20/go3Ip4kxHqC996yuLiN7LZwqB9zdEy1QtYG5XMQu.png",
+        "isFavorite": false,
+        "buttonColor": "#FF9F0A"
+    },
+    {
+        "name": "Thing",
+        "category": "Superheroes",
+        "state":
+        {
+            "INTELLIGENCE": 30,
+            "POWER": 40,
+            "SPEED": 50,
+            "ENDURANCE": 60,
+            "REACTION": 70,
+            "PROTECTION": 80
+        },
+        "colors": "#5A3207",
+        "id": 1003,
+        "imageURL": "https://s3.iimg.su/s/20/gwXj70fxBS6Z0PF4ziTmAGvIN4Ti5mNK0TUefOoh.png",
+        "isFavorite": false,
+        "buttonColor": "#FF9F0A"
+    },
+    {
+        "name": "Venom",
+        "category": "Supervillains",
+        "state":
+        {
+            "INTELLIGENCE": 30,
+            "POWER": 40,
+            "SPEED": 50,
+            "ENDURANCE": 60,
+            "REACTION": 70,
+            "PROTECTION": 80
+        },
+        "colors": "#1C1C1C",
+        "id": 1004,
+        "imageURL": "https://s3.iimg.su/s/20/gRFFONcxtgzy6YOPaRy4XvlJfhocLRMjhtWPPbZd.png",
+        "isFavorite": true,
+        "buttonColor": "#FF9F0A"
+    },
+    {
+        "name": "Alien",
+        "category": "Supervillains",
+        "state":
+        {
+            "INTELLIGENCE": 30,
+            "POWER": 40,
+            "SPEED": 50,
+            "ENDURANCE": 60,
+            "REACTION": 70,
+            "PROTECTION": 80
+        },
+        "colors": "#155915",
+        "id": 1005,
+        "imageURL": "https://s3.iimg.su/s/20/gRkJHUVxIPbMns2P7gChQNSAOUvIipz9zknOn76T.png",
+        "isFavorite": false,
+        "buttonColor": "#FF9F0A"
+    },
+    {
+        "name": "Krang",
+        "category": "Supervillains",
+        "state":
+        {
+            "INTELLIGENCE": 30,
+            "POWER": 40,
+            "SPEED": 50,
+            "ENDURANCE": 60,
+            "REACTION": 70,
+            "PROTECTION": 80
+        },
+        "colors": "#610C25",
+        "id": 1006,
+        "imageURL": "https://s3.iimg.su/s/20/gLeM1zUxDvak6cmuwrbTIVUp6XZ3PaF6lhF8LNhm.png",
+        "isFavorite": true,
+        "buttonColor": "#FF9F0A"
+    },
+    {
+        "name": "Joker",
+        "category": "Supervillains",
+        "state":
+        {
+            "INTELLIGENCE": 30,
+            "POWER": 40,
+            "SPEED": 50,
+            "ENDURANCE": 60,
+            "REACTION": 70,
+            "PROTECTION": 80
+        },
+        "colors": "#242357",
+        "id": 1007,
+        "imageURL": "https://s3.iimg.su/s/20/gZdi0FlxRaHzhPvT2KQ0HdHSWNcv4lucmz68DVlz.png",
+        "isFavorite": false,
+        "buttonColor": "#FF9F0A"
+    }
+]
